@@ -27,11 +27,46 @@ import {
   poolNumbers,
   poolAgeHours,
 } from '../lib/picks.js';
+import { parseMintAccount, safetyCheck } from '../lib/safety.js';
 
 const run = promisify(execFile);
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const HELPER = '/home/hatch/workspace/custom-connectors/custom.coingecko/bin/coingecko.py';
 const SNAPSHOT = join(ROOT, 'data', 'snapshot.json');
+const SOLANA_RPC = 'https://api.mainnet-beta.solana.com';
+
+/**
+ * Read a token's mint account from the public Solana RPC (no key needed)
+ * and parse its authorities. Returns the parseMintAccount result, or null
+ * when the RPC fails or the account is not a usable mint — the caller
+ * must show "unknown", never guess.
+ */
+async function fetchMint(token) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 20_000);
+  try {
+    const res = await fetch(SOLANA_RPC, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        jsonrpc: '2.0',
+        id: 1,
+        method: 'getAccountInfo',
+        params: [token, { encoding: 'base64' }],
+      }),
+      signal: ctrl.signal,
+    });
+    if (!res.ok) return null;
+    const json = await res.json();
+    const value = json?.result?.value;
+    if (!value) return null;
+    return parseMintAccount(value.data, value.owner);
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(timer);
+  }
+}
 
 async function api(args) {
   const { stdout } = await run('python3', [HELPER, ...args], { timeout: 60_000, maxBuffer: 64 * 1024 * 1024 });
@@ -70,6 +105,7 @@ async function main() {
     const token = tokenAddress(pool);
     let holders = null;
     let spark = null;
+    let mint = null;
     try {
       holders = topHoldersShare(await api(['top-holders', token]));
     } catch (e) {
@@ -80,7 +116,19 @@ async function main() {
     } catch (e) {
       errors.push(`ohlcv ${n.poolAddress.slice(0, 8)}: ${e.message}`);
     }
+    try {
+      mint = await fetchMint(token);
+    } catch (e) {
+      errors.push(`mint ${token.slice(0, 8)}: ${e.message}`);
+    }
     const risk = riskMeter(pool, holders);
+    const age = poolAgeHours(pool, nowMs);
+    const safety = safetyCheck({
+      mint,
+      holdersSharePct: holders ? holders.sharePct : null,
+      liquidityUsd: n.liquidityUsd,
+      poolAgeHours: age === null ? null : age,
+    });
     out.push({
       rank: i + 1,
       name: baseTokenName(pool),
@@ -100,6 +148,7 @@ async function main() {
       ageHours: poolAgeHours(pool, nowMs) === null ? null : Math.round(poolAgeHours(pool, nowMs) * 10) / 10,
       buzz: Math.round(buzzScore(pool) * 100) / 100,
       risk,
+      safety,
       why: whyMoving(pool),
       what: whatIsIt(pool),
       holders: holders ? { sharePct: holders.sharePct, wallets: holders.wallets.slice(0, 5) } : null,
@@ -124,7 +173,7 @@ async function main() {
 
   console.log(JSON.stringify({
     ok: true,
-    picks: out.map((p) => ({ rank: p.rank, name: p.name, risk: p.risk.level, change24: p.change24 })),
+    picks: out.map((p) => ({ rank: p.rank, name: p.name, risk: p.risk.level, safety: p.safety.verdict, change24: p.change24 })),
     errors,
     elapsedMs: Date.now() - started,
   }));

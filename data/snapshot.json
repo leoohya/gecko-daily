@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T10:26:39.312Z",
+    "generatedAt": "2026-12-05T10:49:19.215Z",
     "date": "2026-12-05",
     "source": "CoinGecko Pro API — onchain data, Solana network",
     "note": "Snapshot, not live prices. Picks are ranked by trading activity, not by quality."
@@ -12,31 +12,67 @@
       "tokenAddress": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
       "poolAddress": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
       "dex": "pumpswap",
-      "priceUsd": 0.0008763135964266933,
-      "change24": 3645.168,
-      "changeH1": 63.59,
-      "volume24": 6658192.81920186,
-      "traders24": 15007,
-      "buys24": 95256,
-      "sells24": 65845,
-      "liquidityUsd": 74629.4652,
-      "fdvUsd": 899685.598056875,
+      "priceUsd": 0.0007551956202684655,
+      "change24": 3037.776,
+      "changeH1": 5.913,
+      "volume24": 6724950.10965572,
+      "traders24": 15170,
+      "buys24": 96019,
+      "sells24": 66400,
+      "liquidityUsd": 67436.4737,
+      "fdvUsd": 753774.337756989,
       "createdAt": "2026-12-05T00:35:16Z",
-      "ageHours": 9.9,
-      "buzz": 32.51,
+      "ageHours": 10.2,
+      "buzz": 32.53,
       "risk": {
         "level": "High",
         "points": 4,
-        "reason": "The price moved +3645% in one day — this token is very jumpy."
+        "reason": "The price moved +3038% in one day — this token is very jumpy."
       },
-      "why": "Up +3645% in the last 24 hours. The move sped up in the last hour (+63.6%). About $6.7M changed hands today, and 15,007 people traded it. Buyers outnumbered sellers (95,256 buys vs 65,845 sells).",
-      "what": "A Solana token called P=NIS, trading on PumpSwap against SOL since 2026-12-05. Its total value is about $900K.",
+      "safety": {
+        "verdict": "Be careful",
+        "reason": "The pool is on the small side ($67.4K), so prices can move fast.",
+        "checks": [
+          {
+            "id": "mint",
+            "label": "Can anyone print more?",
+            "status": "ok",
+            "text": "Nobody can print more of this token — that power was given up."
+          },
+          {
+            "id": "freeze",
+            "label": "Can anyone freeze accounts?",
+            "status": "ok",
+            "text": "Nobody can freeze token accounts — your tokens can't be locked by the creator."
+          },
+          {
+            "id": "holders",
+            "label": "How spread out is the supply?",
+            "status": "ok",
+            "text": "The ten biggest wallets hold only 13.85% of the supply between them."
+          },
+          {
+            "id": "liquidity",
+            "label": "How much money is in the pool?",
+            "status": "warn",
+            "text": "The pool is on the small side ($67.4K), so prices can move fast."
+          },
+          {
+            "id": "age",
+            "label": "How long has this been trading?",
+            "status": "warn",
+            "text": "This token is less than a day old — brand-new tokens are the most unpredictable."
+          }
+        ]
+      },
+      "why": "Up +3038% in the last 24 hours. The move sped up in the last hour (+5.9%). About $6.7M changed hands today, and 15,170 people traded it. Buyers outnumbered sellers (96,019 buys vs 66,400 sells).",
+      "what": "A Solana token called P=NIS, trading on PumpSwap against SOL since 2026-12-05. Its total value is about $754K.",
       "holders": {
-        "sharePct": 13.81,
+        "sharePct": 13.85,
         "wallets": [
           {
             "address": "FH8xnCwgoQgk3nXuePEdxYB5SZDTWSZav27smVcHjN1q",
-            "pct": 1.7595,
+            "pct": 1.7985,
             "label": null
           },
           {
@@ -73,7 +109,7 @@
           0.0005364423279854316,
           0.0006016469854875424,
           0.0007004071770791378,
-          0.0008633315267927847
+          0.0007551849288019478
         ],
         "startTs": 1796428800,
         "endTs": 1796464800,
@@ -82,29 +118,181 @@
     },
     {
       "rank": 2,
+      "name": "QI",
+      "tokenAddress": "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump",
+      "poolAddress": "BW6QDjTJVoAZ54niFH7Wr7fcKBWcx6VHpmESXJ8FguUp",
+      "dex": "pumpswap",
+      "priceUsd": 0.0030061141746074247,
+      "change24": 66.442,
+      "changeH1": -5.197,
+      "volume24": 1224215.39196315,
+      "traders24": 15918,
+      "buys24": 158771,
+      "sells24": 99217,
+      "liquidityUsd": 117146.488,
+      "fdvUsd": 2999553.52401882,
+      "createdAt": "2026-12-04T02:33:37Z",
+      "ageHours": 32.3,
+      "buzz": 22.51,
+      "risk": {
+        "level": "Low",
+        "points": 1,
+        "reason": "The price moved +66.4% in one day — a big daily swing."
+      },
+      "safety": {
+        "verdict": "Be careful",
+        "reason": "This pool is only 1 day old — new tokens are unpredictable.",
+        "checks": [
+          {
+            "id": "mint",
+            "label": "Can anyone print more?",
+            "status": "ok",
+            "text": "Nobody can print more of this token — that power was given up."
+          },
+          {
+            "id": "freeze",
+            "label": "Can anyone freeze accounts?",
+            "status": "ok",
+            "text": "Nobody can freeze token accounts — your tokens can't be locked by the creator."
+          },
+          {
+            "id": "holders",
+            "label": "How spread out is the supply?",
+            "status": "ok",
+            "text": "The ten biggest wallets hold only 24.19% of the supply between them."
+          },
+          {
+            "id": "liquidity",
+            "label": "How much money is in the pool?",
+            "status": "ok",
+            "text": "There's $117K in the pool — enough that small trades don't move the price much."
+          },
+          {
+            "id": "age",
+            "label": "How long has this been trading?",
+            "status": "warn",
+            "text": "This pool is only 1 day old — new tokens are unpredictable."
+          }
+        ]
+      },
+      "why": "Up +66.4% in the last 24 hours. It slipped -5.2% in the last hour after rising most of the day. About $1.2M changed hands today, and 15,918 people traded it. Buyers outnumbered sellers (158,771 buys vs 99,217 sells).",
+      "what": "A Solana token called QI, trading on PumpSwap against SOL since 2026-12-04. Its total value is about $3.0M.",
+      "holders": {
+        "sharePct": 24.19,
+        "wallets": [
+          {
+            "address": "B3vXsrHp95y5N5qvqTVt1Gzs1gLnWJCCo7E29kGiJJNH",
+            "pct": 2.4303,
+            "label": null
+          },
+          {
+            "address": "2zdgajqKwBKR812WddQqVwfJCho1sgzXqFqzfYFXyhDp",
+            "pct": 2.4293,
+            "label": null
+          },
+          {
+            "address": "6rk5T28XaxaAFWNVjyYJHF7ofB7HpUcdZEsfDkx1EebN",
+            "pct": 2.4286,
+            "label": null
+          },
+          {
+            "address": "Bn62pevU7BKnZce6EPrUyr72Uz1wx65Eg6anyyW2JJLF",
+            "pct": 2.425,
+            "label": null
+          },
+          {
+            "address": "b7ir94Ea4MFDrvgLHHdKfhuvUJyRpEYpv8NiYc961vo",
+            "pct": 2.4204,
+            "label": null
+          }
+        ]
+      },
+      "spark": {
+        "points": [
+          0.0022703623069132077,
+          0.002331825475820059,
+          0.001810826168480659,
+          0.0020794654827537844,
+          0.0018142776386063791,
+          0.0016343790223402753,
+          0.0020020893809253515,
+          0.002613200607947322,
+          0.002762245060952441,
+          0.00347731254571476,
+          0.0033895804490690906,
+          0.0033476937169391327,
+          0.0034096434713423852,
+          0.0036574404865749558,
+          0.003517559138953936,
+          0.0033747782114162436,
+          0.0030061141746074243
+        ],
+        "startTs": 1796349600,
+        "endTs": 1796464800,
+        "hours": 33
+      }
+    },
+    {
+      "rank": 3,
       "name": "Jesus",
       "tokenAddress": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
       "poolAddress": "6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
       "dex": "pumpswap",
-      "priceUsd": 0.0005184288967657364,
-      "change24": -1.814,
-      "changeH1": 4.586,
-      "volume24": 4275128.06897347,
-      "traders24": 14059,
-      "buys24": 49255,
-      "sells24": 39073,
-      "liquidityUsd": 55879.9157,
-      "fdvUsd": 518437.7684,
+      "priceUsd": 0.0004840112339687828,
+      "change24": -7.788,
+      "changeH1": -16.447,
+      "volume24": 4214321.70596718,
+      "traders24": 13885,
+      "buys24": 48410,
+      "sells24": 38483,
+      "liquidityUsd": 53233.6256,
+      "fdvUsd": 478300.6458,
       "createdAt": "2026-12-04T05:32:38Z",
-      "ageHours": 28.9,
-      "buzz": 21.99,
+      "ageHours": 29.3,
+      "buzz": 22.09,
       "risk": {
         "level": "Low",
         "points": 1,
-        "reason": "The pool is on the small side ($55.9K), so prices can move fast."
+        "reason": "The pool is on the small side ($53.2K), so prices can move fast."
       },
-      "why": "Down -1.8% in the last 24 hours. It bounced +4.6% in the last hour after falling most of the day. About $4.3M changed hands today, and 14,059 people traded it. Buyers outnumbered sellers (49,255 buys vs 39,073 sells).",
-      "what": "A Solana token called Jesus, trading on PumpSwap against SOL since 2026-12-04. Its total value is about $518K.",
+      "safety": {
+        "verdict": "Be careful",
+        "reason": "The pool is on the small side ($53.2K), so prices can move fast.",
+        "checks": [
+          {
+            "id": "mint",
+            "label": "Can anyone print more?",
+            "status": "ok",
+            "text": "Nobody can print more of this token — that power was given up."
+          },
+          {
+            "id": "freeze",
+            "label": "Can anyone freeze accounts?",
+            "status": "ok",
+            "text": "Nobody can freeze token accounts — your tokens can't be locked by the creator."
+          },
+          {
+            "id": "holders",
+            "label": "How spread out is the supply?",
+            "status": "ok",
+            "text": "The ten biggest wallets hold only 17.1% of the supply between them."
+          },
+          {
+            "id": "liquidity",
+            "label": "How much money is in the pool?",
+            "status": "warn",
+            "text": "The pool is on the small side ($53.2K), so prices can move fast."
+          },
+          {
+            "id": "age",
+            "label": "How long has this been trading?",
+            "status": "warn",
+            "text": "This pool is only 1 day old — new tokens are unpredictable."
+          }
+        ]
+      },
+      "why": "Down -7.8% in the last 24 hours. The move sped up in the last hour (-16.4%). About $4.2M changed hands today, and 13,885 people traded it. Buyers outnumbered sellers (48,410 buys vs 38,483 sells).",
+      "what": "A Solana token called Jesus, trading on PumpSwap against SOL since 2026-12-04. Its total value is about $478K.",
       "holders": {
         "sharePct": 17.1,
         "wallets": [
@@ -152,7 +340,7 @@
           0.0006614947235064874,
           0.0005666934943312902,
           0.0005575982824495702,
-          0.0005079189204312934
+          0.0004840112339687828
         ],
         "startTs": 1796360400,
         "endTs": 1796464800,
@@ -160,30 +348,66 @@
       }
     },
     {
-      "rank": 3,
+      "rank": 4,
       "name": "Pois",
       "tokenAddress": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
       "poolAddress": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
       "dex": "pumpswap",
-      "priceUsd": 0.0018098666725077754,
-      "change24": -35.824,
-      "changeH1": 2.121,
-      "volume24": 2563938.61838689,
-      "traders24": 10007,
-      "buys24": 29204,
-      "sells24": 19921,
-      "liquidityUsd": 113269.3028,
-      "fdvUsd": 1776295.54329474,
+      "priceUsd": 0.001558661848196262,
+      "change24": -39.26,
+      "changeH1": -10.676,
+      "volume24": 2550689.51578765,
+      "traders24": 9869,
+      "buys24": 28507,
+      "sells24": 19651,
+      "liquidityUsd": 105389.7586,
+      "fdvUsd": 1557578.9185984,
       "createdAt": "2025-09-25T05:26:21Z",
-      "ageHours": 10469,
-      "buzz": 21.88,
+      "ageHours": 10469.4,
+      "buzz": 21.93,
       "risk": {
         "level": "Low",
         "points": 0,
-        "reason": "Decent liquidity ($113K), holders are spread out, though the price still moved -35.8% today."
+        "reason": "Decent liquidity ($105K), holders are spread out, though the price still moved -39.3% today."
       },
-      "why": "Down -35.8% in the last 24 hours. It bounced +2.1% in the last hour after falling most of the day. About $2.6M changed hands today, and 10,007 people traded it. Buyers outnumbered sellers (29,204 buys vs 19,921 sells).",
-      "what": "A Solana token called Pois, trading on PumpSwap against SOL since 2025-09-25. Its total value is about $1.8M.",
+      "safety": {
+        "verdict": "Safe",
+        "reason": "The checks we could run found nothing alarming.",
+        "checks": [
+          {
+            "id": "mint",
+            "label": "Can anyone print more?",
+            "status": "ok",
+            "text": "Nobody can print more of this token — that power was given up."
+          },
+          {
+            "id": "freeze",
+            "label": "Can anyone freeze accounts?",
+            "status": "ok",
+            "text": "Nobody can freeze token accounts — your tokens can't be locked by the creator."
+          },
+          {
+            "id": "holders",
+            "label": "How spread out is the supply?",
+            "status": "ok",
+            "text": "The ten biggest wallets hold only 23.04% of the supply between them."
+          },
+          {
+            "id": "liquidity",
+            "label": "How much money is in the pool?",
+            "status": "ok",
+            "text": "There's $105K in the pool — enough that small trades don't move the price much."
+          },
+          {
+            "id": "age",
+            "label": "How long has this been trading?",
+            "status": "ok",
+            "text": "This pool has been trading for 436 days."
+          }
+        ]
+      },
+      "why": "Down -39.3% in the last 24 hours. The move sped up in the last hour (-10.7%). About $2.6M changed hands today, and 9,869 people traded it. Buyers outnumbered sellers (28,507 buys vs 19,651 sells).",
+      "what": "A Solana token called Pois, trading on PumpSwap against SOL since 2025-09-25. Its total value is about $1.6M.",
       "holders": {
         "sharePct": 23.04,
         "wallets": [
@@ -194,7 +418,7 @@
           },
           {
             "address": "ED6mMiG51zNTh7KaUcQW3fhKQeEYzgfE3FSdpX3QtAhk",
-            "pct": 3.0928,
+            "pct": 3.0933,
             "label": null
           },
           {
@@ -244,91 +468,11 @@
           0.002202950418552296,
           0.001980194455908434,
           0.0016288231740878517,
-          0.0018006720449668906
+          0.001558661848196262
         ],
         "startTs": 1795863600,
         "endTs": 1796464800,
         "hours": 168
-      }
-    },
-    {
-      "rank": 4,
-      "name": "QI",
-      "tokenAddress": "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump",
-      "poolAddress": "BW6QDjTJVoAZ54niFH7Wr7fcKBWcx6VHpmESXJ8FguUp",
-      "dex": "pumpswap",
-      "priceUsd": 0.002686377926879886,
-      "change24": 24.655,
-      "changeH1": -16.447,
-      "volume24": 1223670.76041415,
-      "traders24": 15959,
-      "buys24": 159025,
-      "sells24": 98778,
-      "liquidityUsd": 111671.1546,
-      "fdvUsd": 2711966.97096555,
-      "createdAt": "2026-12-04T02:33:37Z",
-      "ageHours": 31.9,
-      "buzz": 21.68,
-      "risk": {
-        "level": "Low",
-        "points": 0,
-        "reason": "Decent liquidity ($112K), holders are spread out, though the price still moved +24.7% today."
-      },
-      "why": "Up +24.7% in the last 24 hours. It slipped -16.4% in the last hour after rising most of the day. About $1.2M changed hands today, and 15,959 people traded it. Buyers outnumbered sellers (159,025 buys vs 98,778 sells).",
-      "what": "A Solana token called QI, trading on PumpSwap against SOL since 2026-12-04. Its total value is about $2.7M.",
-      "holders": {
-        "sharePct": 24.19,
-        "wallets": [
-          {
-            "address": "B3vXsrHp95y5N5qvqTVt1Gzs1gLnWJCCo7E29kGiJJNH",
-            "pct": 2.4303,
-            "label": null
-          },
-          {
-            "address": "2zdgajqKwBKR812WddQqVwfJCho1sgzXqFqzfYFXyhDp",
-            "pct": 2.4293,
-            "label": null
-          },
-          {
-            "address": "6rk5T28XaxaAFWNVjyYJHF7ofB7HpUcdZEsfDkx1EebN",
-            "pct": 2.4286,
-            "label": null
-          },
-          {
-            "address": "Bn62pevU7BKnZce6EPrUyr72Uz1wx65Eg6anyyW2JJLF",
-            "pct": 2.425,
-            "label": null
-          },
-          {
-            "address": "b7ir94Ea4MFDrvgLHHdKfhuvUJyRpEYpv8NiYc961vo",
-            "pct": 2.4204,
-            "label": null
-          }
-        ]
-      },
-      "spark": {
-        "points": [
-          0.0022703623069132077,
-          0.002331825475820059,
-          0.001810826168480659,
-          0.0020794654827537844,
-          0.0018142776386063791,
-          0.0016343790223402753,
-          0.0020020893809253515,
-          0.002613200607947322,
-          0.002762245060952441,
-          0.00347731254571476,
-          0.0033895804490690906,
-          0.0033476937169391327,
-          0.0034096434713423852,
-          0.0036574404865749558,
-          0.003517559138953936,
-          0.0033747782114162436,
-          0.0026983642725592716
-        ],
-        "startTs": 1796349600,
-        "endTs": 1796464800,
-        "hours": 33
       }
     },
     {
@@ -337,25 +481,61 @@
       "tokenAddress": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
       "poolAddress": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
       "dex": "pumpswap",
-      "priceUsd": 0.0002867490272668485,
-      "change24": -10.42,
-      "changeH1": 3.5,
-      "volume24": 2204871.18154156,
-      "traders24": 5892,
-      "buys24": 25337,
-      "sells24": 21192,
-      "liquidityUsd": 37263.0889,
-      "fdvUsd": 284554.194046504,
+      "priceUsd": 0.0002683164276185001,
+      "change24": -16.178,
+      "changeH1": 7.689,
+      "volume24": 2208518.56417366,
+      "traders24": 5900,
+      "buys24": 25382,
+      "sells24": 21248,
+      "liquidityUsd": 35930.9372,
+      "fdvUsd": 266262.681077123,
       "createdAt": "2026-12-04T12:30:50Z",
-      "ageHours": 21.9,
-      "buzz": 20.88,
+      "ageHours": 22.3,
+      "buzz": 21,
       "risk": {
         "level": "Medium",
         "points": 2,
-        "reason": "The pool is on the small side ($37.3K), so prices can move fast."
+        "reason": "The pool is on the small side ($35.9K), so prices can move fast."
       },
-      "why": "Down -10.4% in the last 24 hours. It bounced +3.5% in the last hour after falling most of the day. About $2.2M changed hands today, and 5,892 people traded it.",
-      "what": "A Solana token called Suzy, trading on PumpSwap against SOL since 2026-12-04. Its total value is about $285K.",
+      "safety": {
+        "verdict": "Be careful",
+        "reason": "The pool is on the small side ($35.9K), so prices can move fast.",
+        "checks": [
+          {
+            "id": "mint",
+            "label": "Can anyone print more?",
+            "status": "ok",
+            "text": "Nobody can print more of this token — that power was given up."
+          },
+          {
+            "id": "freeze",
+            "label": "Can anyone freeze accounts?",
+            "status": "ok",
+            "text": "Nobody can freeze token accounts — your tokens can't be locked by the creator."
+          },
+          {
+            "id": "holders",
+            "label": "How spread out is the supply?",
+            "status": "ok",
+            "text": "The ten biggest wallets hold only 17.43% of the supply between them."
+          },
+          {
+            "id": "liquidity",
+            "label": "How much money is in the pool?",
+            "status": "warn",
+            "text": "The pool is on the small side ($35.9K), so prices can move fast."
+          },
+          {
+            "id": "age",
+            "label": "How long has this been trading?",
+            "status": "warn",
+            "text": "This token is less than a day old — brand-new tokens are the most unpredictable."
+          }
+        ]
+      },
+      "why": "Down -16.2% in the last 24 hours. It bounced +7.7% in the last hour after falling most of the day. About $2.2M changed hands today, and 5,900 people traded it.",
+      "what": "A Solana token called Suzy, trading on PumpSwap against SOL since 2026-12-04. Its total value is about $266K.",
       "holders": {
         "sharePct": 17.43,
         "wallets": [
@@ -410,7 +590,7 @@
           0.00026249598183266797,
           0.0002496044128778339,
           0.0003130005644282249,
-          0.0002902262883531828
+          0.0002683164276185001
         ],
         "startTs": 1796385600,
         "endTs": 1796464800,

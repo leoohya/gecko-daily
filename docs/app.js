@@ -93,6 +93,14 @@
     return '<span class="risk ' + level.toLowerCase() + '">' + esc(level) + ' risk</span>';
   }
 
+  function safetyBadge(safety) {
+    if (!safety || !safety.verdict) return '';
+    var v = safety.verdict;
+    var cls = v === 'Safe' ? 'safe' : v === 'Be careful' ? 'careful' : v === 'Risky' ? 'risky' : 'unknown';
+    var mark = v === 'Safe' ? '✓ ' : v === 'Risky' ? '! ' : v === 'Be careful' ? '! ' : '? ';
+    return '<span class="safety ' + cls + '">' + mark + 'Safety: ' + esc(v) + '</span>';
+  }
+
   function watchButton(pick) {
     var watched = isWatched(pick.tokenAddress);
     return (
@@ -109,7 +117,7 @@
       ' <span class="token-addr">' + esc(shortAddr(pick.tokenAddress)) + '</span></h2></div>' +
       '<div class="price-row"><span class="price">' + fmtPrice(pick.priceUsd) + '</span>' +
       '<span class="chg ' + chgClass(pick.change24) + '">' + fmtPct(pick.change24) + ' today</span>' +
-      riskBadge(pick.risk) + '</div>' +
+      riskBadge(pick.risk) + safetyBadge(pick.safety) + '</div>' +
       '<p class="why">' + esc(pick.why) + '</p>' +
       '<p class="what">' + esc(pick.what) + '</p>' +
       '<div class="mini-stats"><span>Traded today <b>' + fmtUsd(pick.volume24) + '</b></span>' +
@@ -146,6 +154,26 @@
     );
   }
 
+  function safetyHtml(safety) {
+    if (!safety || !safety.verdict || !safety.checks) {
+      return '<p class="plain-note">Safety checks weren\u2019t run for this snapshot.</p>';
+    }
+    var v = safety.verdict;
+    var cls = v === 'Safe' ? 'safe' : v === 'Be careful' ? 'careful' : v === 'Risky' ? 'risky' : 'unknown';
+    var rows = safety.checks
+      .map(function (c) {
+        var mark = c.status === 'ok' ? '✓' : c.status === 'risk' ? '!' : c.status === 'warn' ? '!' : '?';
+        return (
+          '<div class="safety-check ' + c.status + '"><span class="safety-mark">' + mark + '</span>' +
+          '<span><b>' + esc(c.label) + '</b><span class="safety-text">' + esc(c.text) + '</span></span></div>'
+        );
+      })
+      .join('');
+    return (
+      '<div class="safety-box ' + cls + '"><b>' + esc(v) + '</b><p>' + esc(safety.reason) + '</p></div>' + rows
+    );
+  }
+
   function detailHtml(pick) {
     var holders = pick.holders;
     var holderRows = '';
@@ -170,7 +198,7 @@
       '<h2>' + esc(pick.name) + ' <span class="token-addr">' + esc(shortAddr(pick.tokenAddress)) + '</span></h2>' +
       '<div class="price-row"><span class="price">' + fmtPrice(pick.priceUsd) + '</span>' +
       '<span class="chg ' + chgClass(pick.change24) + '">' + fmtPct(pick.change24) + ' today</span>' +
-      riskBadge(pick.risk) + '</div>' +
+      riskBadge(pick.risk) + safetyBadge(pick.safety) + '</div>' +
       '<h3>What is it?</h3><p>' + esc(pick.what) + '</p>' +
       '<p class="plain-note">Gecko Daily has no official description for this token. Be careful with claims you see on social media.</p>' +
       '<h3>Why is it moving?</h3><p>' + esc(pick.why) + '</p>' +
@@ -190,6 +218,8 @@
       '<h3>Risk, in plain words</h3>' +
       '<div class="risk-box ' + (pick.risk.level || 'Medium').toLowerCase() + '"><b>' + esc(pick.risk.level) + ' risk</b><p>' + esc(pick.risk.reason) + '</p></div>' +
       '<p class="plain-note">Risk here means: how wildly the price can swing, and how easily one wallet can move it. It is not a prediction.</p>' +
+      '<h3>Is this token safe?</h3>' + safetyHtml(pick.safety) +
+      '<p class="plain-note">Safety here means: can the creator change the rules (print more tokens, freeze accounts), and how concentrated the supply is. It is not a guarantee — a token can still lose all its value.</p>' +
       '<div class="card-actions">' + watchButton(pick) + '</div>' +
       '</div>'
     );

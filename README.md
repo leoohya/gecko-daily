@@ -14,7 +14,7 @@ track): different code, different UI, different purpose. One project, one
 track — nothing is shared between the two entries except the public
 CoinGecko data plumbing pattern.
 
-- Live demo: _coming with the GitHub Pages publish (docs/ is the site)_
+- Live demo: https://leoohya.github.io/gecko-daily/
 - Demo video (max 3 min): _to be recorded 11–12 Dec_
 - Submission deadline: 15 Dec 2026, 23:59 UTC
 
@@ -32,9 +32,17 @@ CoinGecko data plumbing pattern.
 4. **Risk meter** — Low / Medium / High from observable facts (liquidity,
    holder concentration, daily move, pool age, size), with a one-line
    reason. Risk means "how wildly the price can swing", not a prediction.
-5. **Watchlist** — star any token to keep it on this device (localStorage,
+5. **"Is this token safe?"** — a safety check from real onchain facts:
+   mint authority (can anyone still print more tokens?), freeze authority
+   (can anyone lock token accounts?), holder concentration, liquidity and
+   pool age. Each check gets a plain-words verdict — Safe, Be careful or
+   Risky — and anything a source cannot answer is shown as "unknown",
+   never guessed. Mint and freeze authority are read straight from the
+   Solana mint account (public Solana RPC); a "Safe" verdict means the
+   creator gave up those powers, not a promise the price will hold.
+6. **Watchlist** — star any token to keep it on this device (localStorage,
    no account, no tracking).
-6. **Token detail** — price, 24h change, volume, traders, liquidity, total
+7. **Token detail** — price, 24h change, volume, traders, liquidity, total
    value, biggest wallets, and a 7-day price sparkline, each with a
    plain-words explanation.
 
@@ -74,6 +82,22 @@ lives in that connection and is never written to a file, an environment
 variable, or a log. There is no `.env` with real values; see
 `.env.example`.
 
+## Refreshing the data
+
+The demo is a dated snapshot, not live prices — the header shows exactly
+when it was made. To refresh it, run the same three commands in order:
+
+```bash
+npm run sync      # fetch live CoinGecko data + mint accounts -> data/snapshot.json
+npm run export    # rebuild docs/ from the new snapshot (deterministic)
+npm run screenshots  # retake the three screenshots from the new data
+```
+
+Then push the changed files (the 3 screenshot PNGs go up through the
+GitHub web UI — the push-files tool only carries text). A daily refresh
+runs the same three commands and commits the result; nothing else changes
+between refreshes.
+
 ## How CoinGecko API is used
 
 All market data comes from the CoinGecko Pro API (onchain endpoints,
@@ -97,8 +121,11 @@ no API calls at all. Market data is attributed wherever it is shown
 Everything in the app is Solana onchain data: the tokens are Solana
 tokens, the pools are Solana DEX pools (PumpSwap, Raydium, Orca, Meteora),
 prices are quoted against SOL, and holder concentration comes from Solana
-wallet data. No wallet connection or transaction is involved — this is a
-read-only consumer app.
+wallet data. The safety check also reads each token's mint account from
+the public Solana RPC (`getAccountInfo`) to see whether the mint and
+freeze authorities were given up — no key, no account, no transaction
+involved. No wallet connection or transaction is involved anywhere — this
+is a read-only consumer app.
 
 ## What was built from 1 Dec onwards
 
