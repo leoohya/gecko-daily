@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gecko Daily — Solana tokens people are talking about, in plain words</title>
+<meta name="description" content="Every day, 5 long-tail Solana tokens with the most trading activity, explained in plain words. No jargon, no trading signals.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">G</span>
+      <div>
+        <h1>Gecko Daily</h1>
+        <p class="tagline">Solana tokens people are talking about, in plain words.</p>
+      </div>
+    </div>
+    <p class="snapshot-line" id="snapshot-line">Loading today&rsquo;s picks&hellip;</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav class="tabs" aria-label="Views">
+    <button class="tab active" id="tab-today" data-view="today">Today&rsquo;s picks</button>
+    <button class="tab" id="tab-watchlist" data-view="watchlist">Watchlist <span class="count" id="watch-count">0</span></button>
+  </nav>
+
+  <section id="view-today" aria-label="Today's picks">
+    <p class="intro" id="today-intro"></p>
+    <div id="pick-list" class="pick-list"></div>
+  </section>
+
+  <section id="view-watchlist" aria-label="Watchlist" hidden>
+    <p class="intro">Tokens you&rsquo;re keeping an eye on. Saved on this device only — no account, no tracking.</p>
+    <div id="watch-list" class="pick-list"></div>
+    <p class="empty" id="watch-empty" hidden>Nothing here yet. Tap <strong>&#9734; Watch</strong> on any token to keep it here.</p>
+  </section>
+
+  <section id="view-detail" aria-label="Token detail" hidden>
+    <button class="back" id="back-btn">&larr; Back to today&rsquo;s picks</button>
+    <div id="detail-body"></div>
+  </section>
+
+  <p class="error" id="load-error" hidden>Couldn&rsquo;t load today&rsquo;s data. Please try again later — the snapshot may be refreshing.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Market data by <a href="https://www.coingecko.com/" target="_blank" rel="noopener">CoinGecko</a>. Prices are a snapshot, not live.</p>
+    <p>Gecko Daily is for learning. It never tells you what to buy. Crypto tokens are risky and can lose all their value.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
