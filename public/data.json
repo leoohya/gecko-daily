@@ -1,37 +1,37 @@
 {
   "meta": {
-    "generatedAt": "2026-12-09T00:08:39.047Z",
-    "date": "2026-12-09",
+    "generatedAt": "2026-12-10T00:08:43.829Z",
+    "date": "2026-12-10",
     "source": "CoinGecko Pro API — onchain data, Solana network",
     "note": "Snapshot, not live prices. Picks are ranked by trading activity, not by quality."
   },
   "picks": [
     {
       "rank": 1,
-      "name": "LIANG",
-      "tokenAddress": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
-      "poolAddress": "J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi",
+      "name": "TWO",
+      "tokenAddress": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+      "poolAddress": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
       "dex": "pumpswap",
-      "priceUsd": 0.00038438851447250056,
-      "change24": 170.106,
-      "changeH1": -10.312,
-      "volume24": 1775395.04036304,
-      "traders24": 5339,
-      "buys24": 17013,
-      "sells24": 15834,
-      "liquidityUsd": 45026.2441,
-      "fdvUsd": 368808.969507495,
-      "createdAt": "2026-12-03T01:07:50Z",
-      "ageHours": 143,
-      "buzz": 23.75,
+      "priceUsd": 0.0007029786741108296,
+      "change24": 2505.557,
+      "changeH1": -12.628,
+      "volume24": 2623300.19744279,
+      "traders24": 9882,
+      "buys24": 33347,
+      "sells24": 27147,
+      "liquidityUsd": 67155.986,
+      "fdvUsd": 702978.6741,
+      "createdAt": "2026-12-09T12:10:13Z",
+      "ageHours": 12,
+      "buzz": 31.22,
       "risk": {
-        "level": "Medium",
-        "points": 3,
-        "reason": "The price moved +170% in one day — this token is very jumpy."
+        "level": "High",
+        "points": 4,
+        "reason": "The price moved +2506% in one day — this token is very jumpy."
       },
       "safety": {
         "verdict": "Be careful",
-        "reason": "The pool is on the small side ($45.0K), so prices can move fast.",
+        "reason": "The pool is on the small side ($67.2K), so prices can move fast.",
         "checks": [
           {
             "id": "mint",
@@ -49,113 +49,101 @@
             "id": "holders",
             "label": "How spread out is the supply?",
             "status": "ok",
-            "text": "The ten biggest wallets hold only 17.48% of the supply between them."
+            "text": "The ten biggest wallets hold only 17.81% of the supply between them."
           },
           {
             "id": "liquidity",
             "label": "How much money is in the pool?",
             "status": "warn",
-            "text": "The pool is on the small side ($45.0K), so prices can move fast."
+            "text": "The pool is on the small side ($67.2K), so prices can move fast."
           },
           {
             "id": "age",
             "label": "How long has this been trading?",
             "status": "warn",
-            "text": "This pool is only 5 days old — new tokens are unpredictable."
+            "text": "This token is less than a day old — brand-new tokens are the most unpredictable."
           }
         ]
       },
-      "why": "Up +170% in the last 24 hours. It slipped -10.3% in the last hour after rising most of the day. About $1.8M changed hands today, and 5,339 people traded it.",
-      "what": "A Solana token called LIANG, trading on PumpSwap against SOL since 2026-12-03. Its total value is about $369K.",
+      "why": "Up +2506% in the last 24 hours. It slipped -12.6% in the last hour after rising most of the day. About $2.6M changed hands today, and 9,882 people traded it. Buyers outnumbered sellers (33,347 buys vs 27,147 sells).",
+      "what": "A Solana token called TWO, trading on PumpSwap against SOL since 2026-12-09. Its total value is about $703K.",
       "holders": {
-        "sharePct": 17.48,
+        "sharePct": 17.81,
         "wallets": [
           {
-            "address": "HJvA1AuetuTPYdeEqntxroXWjw8iTBwx1Ly5w6UsJxXp",
-            "pct": 3.3323,
+            "address": "BLvwUkZWoBmXM7zqUnjDGVFtyDo67WhCCyXj4itVENG5",
+            "pct": 3.5742,
             "label": null
           },
           {
-            "address": "8T8MnnNrCk1Dkbbkb4PQuCsWWVCcpaLtZG95tpfvY9Y7",
-            "pct": 2.902,
+            "address": "92HedMSGyfSjxMitZw4K5KDwHTadPbpTjVzjyEFfxLj3",
+            "pct": 2.2083,
             "label": null
           },
           {
-            "address": "3w7j53m6HAH9BbEsdWiBTFCyheg9YP1ugQdbFT7kRvxa",
-            "pct": 2.3655,
+            "address": "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh",
+            "pct": 2.1816,
             "label": null
           },
           {
-            "address": "AusMtCwzrPnPoJUSHYUH9iogVwpWh2ESHC6xWU75tBDo",
-            "pct": 2.3043,
+            "address": "GccvEcZqMrcNdp3CarCasGdN5dUfdQ4wZ6iQsk5myRzX",
+            "pct": 1.9537,
             "label": null
           },
           {
-            "address": "CrasLJ9ywroFd2RN32qC4b2rdCu2tX5CSyBEFnuGSabJ",
-            "pct": 1.7877,
+            "address": "6K6BvEW131wbkhvssFp8PsMXVXUEw8JiCDn9sGLqmePL",
+            "pct": 1.88,
             "label": null
           }
         ]
       },
       "spark": {
         "points": [
-          0.00004766972285875204,
-          0.000007700582937903041,
-          0.000005314856598813578,
-          0.000004378292790198971,
-          0.000005654654470501022,
-          0.000009429234962004435,
-          0.000008719362280810947,
-          0.000005645672415715704,
-          0.00001607535399391435,
-          0.000029480935101212993,
-          0.000037580526283810344,
-          0.00004341619066384588,
-          0.00006106561267393518,
-          0.00007169837877504244,
-          0.00006198796462714064,
-          0.00003192315322915122,
-          0.00004663875075337861,
-          0.00014286406239421271,
-          0.00009740936926739581,
-          0.00017841023919918742,
-          0.0001378736550415047,
-          0.00029714532964895474,
-          0.00036542430594717844,
-          0.0004992529747179839,
-          0.00038438851447250056
+          0.0000802100777046964,
+          0.0002744464177407191,
+          0.00020096329887219952,
+          0.00018542066125365028,
+          0.00010047631117928575,
+          0.00024791287518901434,
+          0.0006853046400579353,
+          0.0007532666198672978,
+          0.0006670781378344554,
+          0.0004794454667905521,
+          0.0007902657104734615,
+          0.0006487222140665305,
+          0.0007029786741108295
         ],
-        "startTs": 1796259600,
-        "endTs": 1796774400,
-        "hours": 144
+        "startTs": 1796817600,
+        "endTs": 1796860800,
+        "hours": 13
       }
     },
     {
       "rank": 2,
-      "name": "SATINU",
-      "tokenAddress": "wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump",
-      "poolAddress": "EqPDoXhYAgtupSPYUXnGxWyiGNKH1ZiFCVqCDJvQjH9k",
+      "name": "LDR",
+      "tokenAddress": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
+      "poolAddress": "BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ",
       "dex": "pumpswap",
-      "priceUsd": 0.0001606147216503885,
-      "change24": -95.027,
-      "changeH1": -22.008,
-      "volume24": 1201973.75079351,
-      "traders24": 10126,
-      "buys24": 169838,
-      "sells24": 104055,
-      "liquidityUsd": 31560.2981,
-      "fdvUsd": 195462.708514248,
-      "createdAt": "2026-12-07T04:47:44Z",
-      "ageHours": 43.3,
-      "buzz": 22.79,
+      "priceUsd": 0.0001339128708738495,
+      "change24": 488.45,
+      "changeH1": 3.02,
+      "volume24": 914551.193668353,
+      "traders24": 3631,
+      "buys24": 11724,
+      "sells24": 10096,
+      "liquidityUsd": 25001.5193,
+      "fdvUsd": 127247.172847964,
+      "createdAt": "2026-12-09T05:45:26Z",
+      "ageHours": 18.4,
+      "buzz": 29.2,
       "risk": {
-        "level": "Medium",
-        "points": 2,
-        "reason": "The pool is on the small side ($31.6K), so prices can move fast."
+        "level": "High",
+        "points": 4,
+        "reason": "The price moved +488% in one day — this token is very jumpy."
       },
       "safety": {
         "verdict": "Be careful",
-        "reason": "The pool is on the small side ($31.6K), so prices can move fast.",
+        "reason": "The pool is on the small side ($25.0K), so prices can move fast.",
         "checks": [
           {
             "id": "mint",
@@ -173,111 +161,108 @@
             "id": "holders",
             "label": "How spread out is the supply?",
             "status": "ok",
-            "text": "The ten biggest wallets hold only 11.42% of the supply between them."
+            "text": "The ten biggest wallets hold only 17.6% of the supply between them."
           },
           {
             "id": "liquidity",
             "label": "How much money is in the pool?",
             "status": "warn",
-            "text": "The pool is on the small side ($31.6K), so prices can move fast."
+            "text": "The pool is on the small side ($25.0K), so prices can move fast."
           },
           {
             "id": "age",
             "label": "How long has this been trading?",
             "status": "warn",
-            "text": "This pool is only 1 day old — new tokens are unpredictable."
+            "text": "This token is less than a day old — brand-new tokens are the most unpredictable."
           }
         ]
       },
-      "why": "Down -95.0% in the last 24 hours. The move sped up in the last hour (-22.0%). About $1.2M changed hands today, and 10,126 people traded it. Buyers outnumbered sellers (169,838 buys vs 104,055 sells).",
-      "what": "A Solana token called SATINU, trading on PumpSwap against SOL since 2026-12-07. Its total value is about $195K.",
+      "why": "Up +488% in the last 24 hours. About $915K changed hands today, and 3,631 people traded it.",
+      "what": "A Solana token called LDR, trading on PumpSwap against SOL since 2026-12-09. Its total value is about $127K.",
       "holders": {
-        "sharePct": 11.42,
+        "sharePct": 17.6,
         "wallets": [
           {
-            "address": "HqrdnbxkicaNRAgAFqyCV2nGyRgTuTi37g13keEAAVC5",
-            "pct": 1.2708,
+            "address": "9mcnEfDRz6yJbmuFMpNRK53wdg32aBDj8H9GW4DaxWV5",
+            "pct": 2.7783,
             "label": null
           },
           {
-            "address": "6n2ufEwRaJZ8vAyu38dJ2T1HBTfQ9JoWuTni8bu5hCDf",
-            "pct": 1.2708,
+            "address": "8oa5a9SGJ5xbsvSJNfYun3wyoAn9kwdWNKV3ZzhZ6wr8",
+            "pct": 2.5678,
             "label": null
           },
           {
-            "address": "8fqtMzxZBuE1d7gPx6PQU8X1tBDUvWxi2xzqvM49M1Z3",
-            "pct": 1.2702,
+            "address": "HJvA1AuetuTPYdeEqntxroXWjw8iTBwx1Ly5w6UsJxXp",
+            "pct": 2.2817,
             "label": null
           },
           {
-            "address": "EHJp693a7ZhAfxx53RQaAdp3RDzYHrZyfF9BckGXBsiV",
-            "pct": 1.2701,
+            "address": "FuUUySqkQxLp17stqoMEr2a7nVftPZFTRmyvrKJygdjD",
+            "pct": 2.0537,
             "label": null
           },
           {
-            "address": "4NWvnA32vtK5cMYFtKbuRATeZANKiuU3iAHvmiqpCfyQ",
-            "pct": 1.2691,
+            "address": "3aQygE5NS55d4FiCfQ6vTozK4ZgT24hVd49EDTHyHiwv",
+            "pct": 1.8537,
             "label": null
           }
         ]
       },
       "spark": {
         "points": [
-          0.0008136267205490788,
-          0.0005895834954336532,
-          0.0007307745299791482,
-          0.0004598204497790455,
-          0.0005650183154686778,
-          0.0012020587424909236,
-          0.0030723142614374906,
-          0.0023737104069774732,
-          0.003917449757569924,
-          0.004148680140827583,
-          0.003694027729683364,
-          0.002846150401359341,
-          0.0016652782763492012,
-          0.001604030188603616,
-          0.0008998023569871725,
-          0.0003634239501600058,
-          0.00031861466410393796,
-          0.0003192217703814877,
-          0.0002896809255108135,
-          0.00023694126004526192,
-          0.00027206495293428576,
-          0.0002605237862312427,
-          0.00016061472165038849
+          0.00003799229773083495,
+          0.000021908611168448716,
+          0.00007906168540983138,
+          0.00010054093774774889,
+          0.00017200976763806633,
+          0.00022052421430274636,
+          0.0002184460824995566,
+          0.00019471414092655847,
+          0.00020653090151557372,
+          0.00018183555157977085,
+          0.00015622630494199576,
+          0.00016219609146999144,
+          0.00015706401397913445,
+          0.00011415390720503553,
+          0.00013530923017311894,
+          0.00013727770553749498,
+          0.00009996769409718762,
+          0.00010895305159624796,
+          0.0001229083560225771,
+          0.0001339128708738495
         ],
-        "startTs": 1796616000,
-        "endTs": 1796774400,
-        "hours": 45
+        "startTs": 1796792400,
+        "endTs": 1796860800,
+        "hours": 20
       }
     },
     {
       "rank": 3,
-      "name": "Poppy",
-      "tokenAddress": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
-      "poolAddress": "GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL",
+      "name": "RUMORS",
+      "tokenAddress": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump",
+      "poolAddress": "FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb",
       "dex": "pumpswap",
-      "priceUsd": 0.00009937492713779265,
-      "change24": -63.925,
-      "changeH1": 6.011,
-      "volume24": 863307.215726812,
-      "traders24": 4133,
-      "buys24": 12411,
-      "sells24": 10267,
-      "liquidityUsd": 23772.3092,
-      "fdvUsd": 95616.4335017457,
-      "createdAt": "2026-12-07T15:25:48Z",
-      "ageHours": 32.7,
-      "buzz": 20.75,
+      "priceUsd": 0.00002409830946668569,
+      "change24": -85.778,
+      "changeH1": -20.109,
+      "volume24": 1575760.1342938,
+      "traders24": 6926,
+      "buys24": 24485,
+      "sells24": 20002,
+      "liquidityUsd": 12484.4444,
+      "fdvUsd": 23400.3172981134,
+      "createdAt": "2026-12-08T21:46:55Z",
+      "ageHours": 26.4,
+      "buzz": 22.2,
       "risk": {
         "level": "High",
         "points": 4,
-        "reason": "Very little money in the pool ($23.8K) — the price can swing sharply on a single trade."
+        "reason": "Very little money in the pool ($12.5K) — the price can swing sharply on a single trade."
       },
       "safety": {
         "verdict": "Risky",
-        "reason": "Very little money in the pool ($23.8K) — the price can swing sharply on a single trade.",
+        "reason": "Very little money in the pool ($12.5K) — the price can swing sharply on a single trade.",
         "checks": [
           {
             "id": "mint",
@@ -295,13 +280,13 @@
             "id": "holders",
             "label": "How spread out is the supply?",
             "status": "ok",
-            "text": "The ten biggest wallets hold only 18.59% of the supply between them."
+            "text": "The ten biggest wallets hold only 14.25% of the supply between them."
           },
           {
             "id": "liquidity",
             "label": "How much money is in the pool?",
             "status": "risk",
-            "text": "Very little money in the pool ($23.8K) — the price can swing sharply on a single trade."
+            "text": "Very little money in the pool ($12.5K) — the price can swing sharply on a single trade."
           },
           {
             "id": "age",
@@ -311,86 +296,210 @@
           }
         ]
       },
-      "why": "Down -63.9% in the last 24 hours. It bounced +6.0% in the last hour after falling most of the day. About $863K changed hands today, and 4,133 people traded it. Buyers outnumbered sellers (12,411 buys vs 10,267 sells).",
-      "what": "A Solana token called Poppy, trading on PumpSwap against SOL since 2026-12-07. Its total value is about $95.6K.",
+      "why": "Down -85.8% in the last 24 hours. The move sped up in the last hour (-20.1%). About $1.6M changed hands today, and 6,926 people traded it. Buyers outnumbered sellers (24,485 buys vs 20,002 sells).",
+      "what": "A Solana token called RUMORS, trading on PumpSwap against SOL since 2026-12-08. Its total value is about $23.4K.",
       "holders": {
-        "sharePct": 18.59,
+        "sharePct": 14.25,
         "wallets": [
           {
-            "address": "BkNiGD1tj1v5AQyN5j2xz3UddvNEfHQhMqu5fNLgvUeY",
-            "pct": 3.7094,
-            "label": null
-          },
-          {
             "address": "87rRdssFiTJKY4MGARa4G5vQ31hmR7MxSmhzeaJ5AAxJ",
-            "pct": 2.7061,
+            "pct": 3.1073,
             "label": null
           },
           {
-            "address": "9H9HU7RsFnovQ9jPXo4Er9EPCdNQaHEtey8f6CpAC4AZ",
-            "pct": 2.3511,
+            "address": "EJoG5vdFp4RW3SPRWhFJZpFNsK56T2TCgEgK6DaMmKyw",
+            "pct": 2.63,
             "label": null
           },
           {
-            "address": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
-            "pct": 2.3083,
+            "address": "2vLWre3LoGAmEkMz6mnqaVFbuF4vMZ8wGD5MqRNGTLEg",
+            "pct": 1.7818,
             "label": null
           },
           {
-            "address": "E8yPLvmZ4EqxvA31Do771FUDX2i5sAZr7yM2XLEUgts5",
-            "pct": 2.1392,
+            "address": "FX7zZiSJTtHSwxwRN3zNEGynNYPtZG2971ApxagSqNtP",
+            "pct": 1.6248,
+            "label": null
+          },
+          {
+            "address": "EKCBPAwwxj7P1g3vvwV29WpH74ddxnzwuFBjj4UU5JeW",
+            "pct": 1.3441,
             "label": null
           }
         ]
       },
       "spark": {
         "points": [
-          0.00011048237296938035,
-          0.00021776375532880937,
-          0.00026062390456236764,
-          0.000290353640480279,
-          0.0002855571389503852,
-          0.00038400596646935396,
-          0.0003073592276383284,
-          0.00021989476809679365,
-          0.00022591635467939037,
-          0.00023421099321729465,
-          0.00024916489990810367,
-          0.0002928808880785456,
-          0.00019067335139639138,
-          0.00011092083176635943,
-          0.00011483987093547779,
-          0.00009606216265281089,
-          0.00009498560676319574,
-          0.00009755140760069674
+          0.000091835138212251,
+          0.0001821620805559085,
+          0.00023874838596663888,
+          0.0002464708084059324,
+          0.0002441301911822566,
+          0.00023793660276236843,
+          0.0001984642600002171,
+          0.00011087660533140733,
+          0.00012289301427512248,
+          0.00014103590994055904,
+          0.00013587355542404777,
+          0.000059445661429227074,
+          0.000056339280520618274,
+          0.000058011731466908,
+          0.000047040049547328836,
+          0.000051257149934449195,
+          0.000053751461362510256,
+          0.00013741617137884123,
+          0.00013169020062708602,
+          0.00008785699281462288,
+          0.00007926291571106477,
+          0.00010421321687058425,
+          0.00009859911480125118,
+          0.00006530032327606374,
+          0.00004525841826902938,
+          0.00003114117882540471,
+          0.00002128907772013147,
+          0.000024098309466685688
         ],
-        "startTs": 1796655600,
-        "endTs": 1796774400,
-        "hours": 34
+        "startTs": 1796763600,
+        "endTs": 1796860800,
+        "hours": 28
       }
     },
     {
       "rank": 4,
-      "name": "CLAUDIA",
-      "tokenAddress": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-      "poolAddress": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "name": "JOSE",
+      "tokenAddress": "nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ",
+      "poolAddress": "DooKsMJL138KtXmumQ14rrupLFPXwTDyn1azRzUXHcWH",
       "dex": "pumpswap",
-      "priceUsd": 0.014074806180367008,
-      "change24": 18.304,
-      "changeH1": -5.3,
-      "volume24": 1506514.00937708,
-      "traders24": 3461,
-      "buys24": 7167,
-      "sells24": 6559,
-      "liquidityUsd": 548065.7167,
-      "fdvUsd": 13301866.0636183,
-      "createdAt": "2026-10-07T01:44:30Z",
-      "ageHours": 1510.4,
-      "buzz": 20.1,
+      "priceUsd": 0.00003443311170407737,
+      "change24": 28.782,
+      "changeH1": -3.993,
+      "volume24": 741508.897527075,
+      "traders24": 4148,
+      "buys24": 14634,
+      "sells24": 11136,
+      "liquidityUsd": 12712.1375,
+      "fdvUsd": 34331.1323781972,
+      "createdAt": "2026-12-09T10:00:02Z",
+      "ageHours": 14.1,
+      "buzz": 19.95,
+      "risk": {
+        "level": "High",
+        "points": 4,
+        "reason": "Very little money in the pool ($12.7K) — the price can swing sharply on a single trade."
+      },
+      "safety": {
+        "verdict": "Risky",
+        "reason": "Very little money in the pool ($12.7K) — the price can swing sharply on a single trade.",
+        "checks": [
+          {
+            "id": "mint",
+            "label": "Can anyone print more?",
+            "status": "ok",
+            "text": "Nobody can print more of this token — that power was given up."
+          },
+          {
+            "id": "freeze",
+            "label": "Can anyone freeze accounts?",
+            "status": "ok",
+            "text": "Nobody can freeze token accounts — your tokens can't be locked by the creator."
+          },
+          {
+            "id": "holders",
+            "label": "How spread out is the supply?",
+            "status": "ok",
+            "text": "The ten biggest wallets hold only 18.98% of the supply between them."
+          },
+          {
+            "id": "liquidity",
+            "label": "How much money is in the pool?",
+            "status": "risk",
+            "text": "Very little money in the pool ($12.7K) — the price can swing sharply on a single trade."
+          },
+          {
+            "id": "age",
+            "label": "How long has this been trading?",
+            "status": "warn",
+            "text": "This token is less than a day old — brand-new tokens are the most unpredictable."
+          }
+        ]
+      },
+      "why": "Up +28.8% in the last 24 hours. It slipped -4.0% in the last hour after rising most of the day. About $742K changed hands today, and 4,148 people traded it. Buyers outnumbered sellers (14,634 buys vs 11,136 sells).",
+      "what": "A Solana token called JOSE, trading on PumpSwap against SOL since 2026-12-09. Its total value is about $34.3K.",
+      "holders": {
+        "sharePct": 18.98,
+        "wallets": [
+          {
+            "address": "FasEmq8Pa2Ym8dLh75T9f5TDffmpVneQYHprR9oos2uH",
+            "pct": 3.1346,
+            "label": null
+          },
+          {
+            "address": "4JXUHGuc8dDAV35xgMUvAjgQGxC5yRHbAHRaDGvbnPaL",
+            "pct": 2.4094,
+            "label": null
+          },
+          {
+            "address": "J2AP2dLJtMjK7yUGsHeP9VMFFjFZn3AKQe9ZT1ZtYSdC",
+            "pct": 2.2168,
+            "label": null
+          },
+          {
+            "address": "Cz2dnPJteQvdpn2tiNHxQG5X9B7UGijMYaq4yr7NKf2E",
+            "pct": 2.0497,
+            "label": null
+          },
+          {
+            "address": "AfENtt3nevWbkv1TdMwvwSiJ9rEZys5CSor76kictnQo",
+            "pct": 2.0428,
+            "label": null
+          }
+        ]
+      },
+      "spark": {
+        "points": [
+          0.00006758486905241016,
+          0.0001761109907945716,
+          0.00012027374471489025,
+          0.00009280439199171437,
+          0.00006260490536002749,
+          0.00004509657050291108,
+          0.00003100750899042013,
+          0.00004228066061802762,
+          0.000036472066856877035,
+          0.00003212737772955148,
+          0.0000604147263011627,
+          0.00004046306956587124,
+          0.000036578743670695135,
+          0.0000316051949024552,
+          0.000034433111704077365
+        ],
+        "startTs": 1796810400,
+        "endTs": 1796860800,
+        "hours": 15
+      }
+    },
+    {
+      "rank": 5,
+      "name": "TripleT",
+      "tokenAddress": "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
+      "poolAddress": "3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD",
+      "dex": "pumpswap",
+      "priceUsd": 0.0031471677433692544,
+      "change24": 84.17,
+      "changeH1": 17.594,
+      "volume24": 515052.492488643,
+      "traders24": 1773,
+      "buys24": 3335,
+      "sells24": 2703,
+      "liquidityUsd": 324419.7232,
+      "fdvUsd": 3145597.87881359,
+      "createdAt": "2026-02-24T08:43:46Z",
+      "ageHours": 6927.4,
+      "buzz": 19.87,
       "risk": {
         "level": "Low",
-        "points": 0,
-        "reason": "Decent liquidity ($548K), holders are spread out, and the price moved a modest +18.3% today."
+        "points": 1,
+        "reason": "The price moved +84.2% in one day — a big daily swing."
       },
       "safety": {
         "verdict": "Safe",
@@ -412,205 +521,89 @@
             "id": "holders",
             "label": "How spread out is the supply?",
             "status": "ok",
-            "text": "The ten biggest wallets hold only 18.29% of the supply between them."
+            "text": "The ten biggest wallets hold only 18.98% of the supply between them."
           },
           {
             "id": "liquidity",
             "label": "How much money is in the pool?",
             "status": "ok",
-            "text": "There's $548K in the pool — enough that small trades don't move the price much."
+            "text": "There's $324K in the pool — enough that small trades don't move the price much."
           },
           {
             "id": "age",
             "label": "How long has this been trading?",
             "status": "ok",
-            "text": "This pool has been trading for 62 days."
+            "text": "This pool has been trading for 288 days."
           }
         ]
       },
-      "why": "Up +18.3% in the last 24 hours. It slipped -5.3% in the last hour after rising most of the day. About $1.5M changed hands today, and 3,461 people traded it.",
-      "what": "A Solana token called CLAUDIA, trading on PumpSwap against SOL since 2026-10-07. Its total value is about $13M.",
+      "why": "Up +84.2% in the last 24 hours. The move sped up in the last hour (+17.6%). About $515K changed hands today, and 1,773 people traded it. Buyers outnumbered sellers (3,335 buys vs 2,703 sells).",
+      "what": "A Solana token called TripleT, trading on PumpSwap against SOL since 2026-02-24. Its total value is about $3.1M.",
       "holders": {
-        "sharePct": 18.29,
+        "sharePct": 18.98,
         "wallets": [
           {
-            "address": "BxSyCeHn7v6JUzRrLonRf2QjVv8TQvHTUa8jfD3VqewA",
-            "pct": 4.4658,
+            "address": "8k1BPp8pCxq7RJxxBz3BUxvBjsfjhkHKnhr2WSQABGM9",
+            "pct": 3.3265,
             "label": null
           },
           {
-            "address": "4GELppbfrevo3eQ8nAywmN2irRrCeGTSmQ19vwzyTS8P",
-            "pct": 2.3543,
+            "address": "42fB6KWYCTRVxCBh3iCZ9zRF83srUcHvh2Twy5sUKNbd",
+            "pct": 2.7004,
             "label": null
           },
           {
-            "address": "49KBrKBiG91fHRrfDcf9xWyrwuzhiRaP2Ag4TmUADbTw",
-            "pct": 2.3185,
+            "address": "JD4r4SXYiJGfNgpz74eExYKqhrKS6xmdokNKi7mEFrj1",
+            "pct": 2.3717,
             "label": null
           },
           {
-            "address": "EjhX8RakDRQzxg8YHAPDvVNPp2eog8bWX26KDmhivBhf",
-            "pct": 1.8713,
+            "address": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
+            "pct": 1.9731,
             "label": null
           },
           {
-            "address": "3zufTvMinxWrAgupp28TeeAdw3bJFBMXN32VneWPhd9f",
-            "pct": 1.8692,
+            "address": "87rRdssFiTJKY4MGARa4G5vQ31hmR7MxSmhzeaJ5AAxJ",
+            "pct": 1.938,
             "label": null
           }
         ]
       },
       "spark": {
         "points": [
-          0.013271227311625557,
-          0.01549331768085034,
-          0.015608840570304566,
-          0.013443964737658059,
-          0.012216385489513992,
-          0.010114835492948301,
-          0.010769277764883112,
-          0.010141050697728114,
-          0.010056247505235262,
-          0.009270048348817665,
-          0.009339028376653711,
-          0.0085464650532152,
-          0.007809161770577367,
-          0.008951987071544794,
-          0.008682445505688977,
-          0.009424959162202515,
-          0.010805180609821764,
-          0.010551858678438159,
-          0.011010737068958026,
-          0.01032708215965061,
-          0.009950956886545306,
-          0.010592829950804957,
-          0.010817877908600296,
-          0.01218342529460661,
-          0.011654466949385033,
-          0.013006462559408686,
-          0.012353841390445701,
-          0.014335334572966431,
-          0.014074806180367008
+          0.0018253151004368202,
+          0.0016615003599776618,
+          0.0016365367147501359,
+          0.0014158183380687844,
+          0.0016386760608024095,
+          0.001618630588402511,
+          0.0016468193430770972,
+          0.001503561605711537,
+          0.0013633101026824573,
+          0.0015432051447894194,
+          0.0014270995011746908,
+          0.0013930888069788952,
+          0.0014655642508117114,
+          0.0014707569021294542,
+          0.001572427718640289,
+          0.00175808902872952,
+          0.0016958012106970699,
+          0.0016251513883765703,
+          0.0016370359555081045,
+          0.0017036899857250046,
+          0.001701550541888008,
+          0.001738995237050725,
+          0.0016941338700281105,
+          0.0017377061224622364,
+          0.0016641723040073106,
+          0.0016730979513805545,
+          0.0017277934532590182,
+          0.002058483640321206,
+          0.003150832344430705
         ],
-        "startTs": 1796173200,
-        "endTs": 1796774400,
+        "startTs": 1796259600,
+        "endTs": 1796860800,
         "hours": 168
-      }
-    },
-    {
-      "rank": 5,
-      "name": "SANTAHAT",
-      "tokenAddress": "4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru",
-      "poolAddress": "AYzvYWV6Q2pHWs18JRAesCZUzxRp6JVg8WavWbVmk1Gs",
-      "dex": "pumpswap",
-      "priceUsd": 0.00007149272404896836,
-      "change24": -46.46,
-      "changeH1": 0.495,
-      "volume24": 616421.737004758,
-      "traders24": 3820,
-      "buys24": 11315,
-      "sells24": 9138,
-      "liquidityUsd": 20791.7127,
-      "fdvUsd": 71944.3085852661,
-      "createdAt": "2026-12-07T17:16:30Z",
-      "ageHours": 30.9,
-      "buzz": 20.04,
-      "risk": {
-        "level": "Medium",
-        "points": 3,
-        "reason": "Very little money in the pool ($20.8K) — the price can swing sharply on a single trade."
-      },
-      "safety": {
-        "verdict": "Risky",
-        "reason": "Very little money in the pool ($20.8K) — the price can swing sharply on a single trade.",
-        "checks": [
-          {
-            "id": "mint",
-            "label": "Can anyone print more?",
-            "status": "ok",
-            "text": "Nobody can print more of this token — that power was given up."
-          },
-          {
-            "id": "freeze",
-            "label": "Can anyone freeze accounts?",
-            "status": "ok",
-            "text": "Nobody can freeze token accounts — your tokens can't be locked by the creator."
-          },
-          {
-            "id": "holders",
-            "label": "How spread out is the supply?",
-            "status": "ok",
-            "text": "The ten biggest wallets hold only 13.74% of the supply between them."
-          },
-          {
-            "id": "liquidity",
-            "label": "How much money is in the pool?",
-            "status": "risk",
-            "text": "Very little money in the pool ($20.8K) — the price can swing sharply on a single trade."
-          },
-          {
-            "id": "age",
-            "label": "How long has this been trading?",
-            "status": "warn",
-            "text": "This pool is only 1 day old — new tokens are unpredictable."
-          }
-        ]
-      },
-      "why": "Down -46.5% in the last 24 hours. About $616K changed hands today, and 3,820 people traded it. Buyers outnumbered sellers (11,315 buys vs 9,138 sells).",
-      "what": "A Solana token called SANTAHAT, trading on PumpSwap against SOL since 2026-12-07. Its total value is about $71.9K.",
-      "holders": {
-        "sharePct": 13.74,
-        "wallets": [
-          {
-            "address": "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP",
-            "pct": 3.318,
-            "label": null
-          },
-          {
-            "address": "D6DBukvwHnT8E6s2BjBfzJsLA5WaXJvVHRo55j8hZSc5",
-            "pct": 3.3016,
-            "label": null
-          },
-          {
-            "address": "2SeHoXXuWsSj4GanNS5TJfpmKNUtTB9pmtkYQdbyqRQ9",
-            "pct": 1.5322,
-            "label": null
-          },
-          {
-            "address": "9kLAAApgPZTnCoHZSfRH68KDsuYtQgNrNzR2jschrCm3",
-            "pct": 1.4738,
-            "label": null
-          },
-          {
-            "address": "fEi4qSJKAPM9kWzRmGoEgAn9eyGFEHuHTkEsVQ8HnbP",
-            "pct": 1.4194,
-            "label": null
-          }
-        ]
-      },
-      "spark": {
-        "points": [
-          0.00016410473572328596,
-          0.00022562206086986544,
-          0.00010275881156368818,
-          0.00012107524454286343,
-          0.00013205761078459463,
-          0.00012766365502408898,
-          0.0001606380554415145,
-          0.00019195026814119987,
-          0.000189930482572527,
-          0.00014011305755241236,
-          0.0001522372526146057,
-          0.00015943812507099715,
-          0.00015324850360542205,
-          0.00017423605391003453,
-          0.0001441972974432622,
-          0.00007564529523146494,
-          0.00007149272404896835
-        ],
-        "startTs": 1796662800,
-        "endTs": 1796774400,
-        "hours": 32
       }
     }
   ]
